@@ -1,0 +1,13 @@
+{
+    "manifest_version": 3,
+    "name": "YouTube Shorts Converter",
+    "version": "1.0",
+    "description": "YouTube Shortsを通常の動画プレイヤーにリダイレクト",
+    "permissions": [
+        "webNavigation",
+        "tabs"
+    ],
+    "background": {
+        "service_worker": "redirect.js"
+    }
+}
